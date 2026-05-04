@@ -1,0 +1,54 @@
+# Node / Build files (if using any tools like Vite, npm, etc.)
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# WordPress core (if repo includes full WP install)
+wp-admin/
+wp-includes/
+
+# WordPress uploads (media files)
+wp-content/uploads/
+
+# Plugins (optional: ignore if not developing plugins)
+wp-content/plugins/
+
+# Cache / temp files
+.cache/
+*.tmp
+
+# Composer (if used)
+vendor/
+composer.lock
+
+# Debug
+debug.log
+
+# Backup files
+*.bak
+*.backup
+
+# Mac resource fork files
+._*
+
+# ZIP files
+*.zip
